@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Bitwig wheel remap
+Comment=Firefox-style wheel modifiers in Bitwig Studio (Shift+wheel horizontal scroll, Ctrl+wheel zoom)
+Exec=/usr/bin/python3 /home/yannick/Downloads/bitwig-wheel-remap/bitwig-wheel-remap.py
+X-GNOME-Autostart-enabled=true
+NoDisplay=true
